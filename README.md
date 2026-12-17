@@ -4,7 +4,9 @@ Measure whether predicted probabilities match observed outcomes using reliabilit
 
 **PROBABILITY ESTIMATION** · Vanilla JavaScript · Local processing · No dependencies
 
-## Run
+**[Launch interactive demo ↗](https://jadon0509.github.io/Calibration-Lens/)**
+
+## Run offline
 
 Download [index.html](index.html) using GitHub's Download raw file button and open it in a modern browser. The sample runs immediately. Edit the input and click **Run analysis**. **Reset sample** restores the example.
 
